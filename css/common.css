@@ -1,0 +1,29 @@
+/* 전체 바디(Body) 기본 설정 */
+body {
+  min-height: 100vh;
+  font-family: 'YeogiOttaeJalnan', sans-serif;
+}
+
+/* 웹 폰트 설정 */
+@font-face {
+    font-family: 'YeogiOttaeJalnan';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_four@1.2/JalnanOTF00.woff') format('woff');
+    font-weight: normal;
+    font-display: swap;
+}
+
+/* 링크(a 태그) 공통 초기화 */
+a {
+  text-decoration: none; /* 링크의 기본 밑줄 제거 */
+}
+
+/* 콘텐츠 영역을 일정한 최대 너비로 잡아주는 공통 레이아웃 클래스 (.inner) */
+.inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 0 20px;
+}
